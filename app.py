@@ -86,6 +86,6 @@ st.pyplot(fig)
 # 5. Thông tin người tạo ứng dụng ở cuối trang với chữ nhỏ
 st.markdown("---")
 st.markdown(
-    "<p style='font-size: 12px; color: gray; text-align: center;'>Người thực hiện: [Điền Họ và tên của bạn] - MSSV: [Điền MSSV của bạn]</p>",
+    "<p style='font-size: 12px; color: gray; text-align: center;'>Người thực hiện: [Nguyễn Đức Duy] - MSSV: [051208001482]</p>",
     unsafe_allow_html=True
 )
